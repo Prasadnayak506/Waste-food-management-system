@@ -4,11 +4,11 @@ A full-stack food donation platform with web, mobile, and backend services.
 
 ## Tech Stack
 
-- MongoDB
-- Express.js
-- React (Vite)
-- React Native (Expo)
-- Node.js
+- MongoDB -- for database
+- Express.js  -- for backend(Node.js) code easy and efficient 
+- React (Vite) -- frontend for web(laptop)
+- React Native (Expo) -frontend  for mobile application
+- Node.js -for  backend
 
 ## Repository Structure
 
